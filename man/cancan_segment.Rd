@@ -20,6 +20,7 @@ cancan_segment(
   chr.vec = 1:22,
   thresh.tab = NULL,
   keep.gap.segs = T,
+  phased.baf = F,
   flipped.phased.baf.plot.paths = NULL
 )
 }

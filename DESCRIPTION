@@ -1,6 +1,6 @@
 Package: CANCAN
 Title: Copy number ANalysis in CANcer
-Version: 0.16.1
+Version: 1.17.1
 Authors@R: 
     person("Arne", "Pladsen", , "arne.v.pladsen@gmail.com", role = c("aut", "cre"))
 Description: CANCAN enables integrated copy number and mutation analysis from a wide spectrum of sequencing platforms.
