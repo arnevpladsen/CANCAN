@@ -1,13 +1,15 @@
 Package: CANCAN
-Title: Copy number ANalysis in CANcer
+Title: Copy Number Analysis in Cancer
 Version: 1.17.1
 Authors@R: 
     person("Arne", "Pladsen", , "arne.v.pladsen@gmail.com", role = c("aut", "cre"))
-Description: CANCAN enables integrated copy number and mutation analysis from a wide spectrum of sequencing platforms.
-License: `use_mit_license()`
+Description: Provides tools for integrated analysis of copy number and somatic mutation data across a wide range of sequencing platforms. Designed for use in precision cancer diagnostics, the package includes methods for normalization, feature extraction, and visualization of genomic alterations.
+License: MIT + file LICENSE
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
 RoxygenNote: 7.3.1
 Depends: 
     R (>= 3.5)
 LazyData: true
+URL: https://github.com/arnevpladsen/CANCAN
+BugReports: https://github.com/arnevpladsen/CANCAN/issues
