@@ -28,19 +28,25 @@ install.packages("devtools")
 
 # Install CANCAN from GitHub
 devtools::install_github("arnevpladsen/CANCAN")
-
+```
 
 ## Details
 
-The main function in the carma package is the ```CANCAN_pipeline``` function. The minimum required input for running the funciton is 1) normalized copy ratio data and 2) allele frequency data from a tumor sample. Allele frequencies from a panel of normals can optionally be added in order to perform normalization of allele frequenices. Haplotype data from phasing may additionally be added for improved allele frequency estimation.
-
+The main function in the carma package is the `CANCAN_pipeline`
+function. The minimum required input for running the funciton is 1)
+normalized copy ratio data and 2) allele frequency data from a tumor
+sample. Allele frequencies from a panel of normals can optionally be
+added in order to perform normalization of allele frequenices. Haplotype
+data from phasing may additionally be added for improved allele
+frequency estimation.
 
 ## Authors
+
 Maintainer: Arne Pladsen <arne.v.pladsen@gmail.com>
 
-
 ## Examples
-```R
+
+``` r
 
 # Run CANCAN pipeline 
         CANCAN_pipeline(

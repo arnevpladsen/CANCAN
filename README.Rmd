@@ -23,7 +23,7 @@ install.packages("devtools")
 
 # Install CANCAN from GitHub
 devtools::install_github("arnevpladsen/CANCAN")
-
+```
 
 ## Details
 
